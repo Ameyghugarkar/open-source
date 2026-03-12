@@ -74,4 +74,4 @@ SARA2/
 
 ## 📜 License
 
-MIT License. Built with ❤️ by [Your Name].
+MIT License. Built with ❤️ by Amey.
